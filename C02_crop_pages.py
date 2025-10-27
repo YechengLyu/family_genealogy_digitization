@@ -6,7 +6,7 @@ from pathlib import Path
 
 def main():
     # 设置图片文件夹路径
-    folder_path = Path(r"C:\WebScreenshots\Book1")
+    folder_path = Path(r"data\Book1")
     file_list = glob(str(folder_path / "*.png"))
 
     # 按页码重新排序文件列表

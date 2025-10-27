@@ -66,7 +66,7 @@ def is_page_same(prev_screenshot, current_screenshot, threshold=0.95):
 def main():
     # 配置参数
     # time.sleep(3)
-    save_path = r"C:\WebScreenshots"  # 修改为你想要的保存路径
+    save_path = r"data\Book1"  # 修改为你想要的保存路径
     os.makedirs(save_path,exist_ok=True)
     filename_prefix = "page"
     next_button_position = None  # 如果知道精确位置，设置为 (x, y)
